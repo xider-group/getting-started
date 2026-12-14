@@ -22,6 +22,7 @@
 
 #pragma once
 
+#include <cstddef>
 #include <memory>
 #include <string>
 
@@ -46,6 +47,11 @@
  * WidgetExamples.cpp and its class to app::Application in
  * src/Application.hpp, in the order of docs/getting-started/README.md.
  */
+
+namespace guillaume::entities
+{
+	class Surface;
+}
 
 namespace app::scenes::widgets
 {
@@ -310,6 +316,36 @@ namespace app::scenes::widgets
 		public:
 		using Page::Page;
 		void onEnter(void) override;
+	};
+
+	/**
+	 * @brief The Surface example page: the elevation levels, the two modes
+	 * and the setters that restyle a surface at run time.
+	 *
+	 * Opened by the Surface page button of the Containers page, or at
+	 * start-up with GETTING_STARTED_WIDGET=surface. Its Back button returns
+	 * to the Containers page. Each click prints a `[gallery]` line.
+	 */
+	class SurfaceExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the surfaces and their controls.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Release the surface the controls change.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The surface the Elevation and Mode buttons restyle.
+		std::shared_ptr<guillaume::entities::Surface> _interactive;
+		std::size_t _level { 3 };	  ///< Index of the elevation level
+		bool _isElevated { true };	  ///< Whether it casts a shadow
 	};
 
 }	 // namespace app::scenes::widgets
