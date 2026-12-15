@@ -107,7 +107,9 @@ jobs:
             assets/scripts/manifest.txt \
             assets/scripts/app.py \
             assets/shaders/default.vert.spv \
-            assets/fonts/Roboto-Regular.ttf \
+            assets/fonts/Roboto/Roboto-Regular.ttf \
+            assets/fonts/Material_Symbols_Rounded/MaterialSymbolsRounded-VariableFont_FILL,GRAD,opsz,wght.ttf \
+            assets/fonts/Material_Symbols_Sharp/MaterialSymbolsSharp-VariableFont_FILL,GRAD,opsz,wght.ttf \
             assets/textures/default_texture.png
           do
             grep -q "$entry" apk-contents.txt || { echo "Missing in APK: $entry"; exit 1; }
