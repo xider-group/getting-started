@@ -45,6 +45,8 @@ add_library(${APP_NAME}_core STATIC
     scenes/widgets/DividerExamplePage.cpp
     scenes/widgets/TextFieldExamplePage.cpp
     scenes/widgets/SearchExamplePage.cpp
+    scenes/widgets/SurfaceExamplePage.cpp
+    scenes/widgets/CardExamplePage.cpp
     scenes/widgets/ViewExamplePage.cpp
 )
 

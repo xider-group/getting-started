@@ -98,7 +98,32 @@ namespace app::scenes::gallery
 			outlined->addAction("Share", logger("Card action: share"));
 			outlined->addAction("Open", logger("Card action: open"));
 			widgets.push_back(outlined);
+
+			entities::Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeIconButton(
+				row, "Card page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::CardExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
 			endRow(row, "Card", widgets);
+		}
+
+		// Surface is a panel whose fill follows its elevation; its example
+		// page shows the levels, the modes and the setters.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto surfacePage = builder.makeButton(
+				row, "Surface page",
+				[this]() {
+					goToScene<widgets::SurfaceExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Surface", { surfacePage });
 		}
 
 		// View is the container the page itself is built from; its example
