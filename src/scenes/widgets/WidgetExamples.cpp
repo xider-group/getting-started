@@ -86,6 +86,9 @@ namespace app::scenes::widgets
 		if (slug == "surface") {
 			home.goToScene<SurfaceExamplePage>();
 		}
+		if (slug == "card") {
+			home.goToScene<CardExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets

@@ -56,6 +56,25 @@ namespace guillaume::entities
 namespace app::scenes::widgets
 {
 	/**
+	 * @brief The Card example page: the three variants, a card with every
+	 * section, the builder options and the disabled state.
+	 *
+	 * Opened by the Card page button of the Containers page, or at start-up
+	 * with GETTING_STARTED_WIDGET=card. Its Back button returns to the
+	 * Containers page.
+	 */
+	class CardExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the cards and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief The View example page: a column, a row and their layout.
 	 *
 	 * A filled column and a transparent row, both with a fixed size, plus
