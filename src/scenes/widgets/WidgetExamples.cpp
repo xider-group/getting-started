@@ -80,6 +80,9 @@ namespace app::scenes::widgets
 		if (slug == "image") {
 			home.goToScene<ImageExamplePage>();
 		}
+		if (slug == "divider") {
+			home.goToScene<DividerExamplePage>();
+		}
 		if (slug == "search") {
 			home.goToScene<SearchExamplePage>();
 		}

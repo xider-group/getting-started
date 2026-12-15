@@ -29,6 +29,8 @@
 
 #include "scenes/gallery/GalleryPages.hpp"
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 #include <guillaume/theme.hpp>
 
 #include <guillaume/entities/badge.hpp>
@@ -67,6 +69,20 @@ namespace app::scenes::gallery
 			widgets.push_back(
 				badgeBuilder.makeBadge(row, "999+", Badge::Variant::Large));
 			endRow(row, "Divider, Badge", widgets);
+		}
+
+		// The Divider example page: variants, thicknesses and options.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto dividerPage = builder.makeButton(
+				row, "Divider page",
+				[this]() {
+					goToScene<widgets::DividerExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Divider", { dividerPage });
 		}
 
 		// List with a subheader, rows, a divider and an accordion.

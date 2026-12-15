@@ -67,7 +67,7 @@ the widgets appear on that page.
 | `Surface` | `surface` — [`surface.md`](surface.md) | `SurfaceExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=surface` |
 | `Card` | `card` — [`card.md`](card.md) | `CardExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=card` |
 | `View` | `view` — [`view.md`](view.md) | `ViewExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=view` |
-| `Divider` | `divider` — `divider.md` | `DividerExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=divider` |
+| `Divider` | `divider` — [`divider.md`](divider.md) | `DividerExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=divider` |
 | `Badge` | `badge` — `badge.md` | `BadgeExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=badge` |
 | `List` | `list` — `list.md` | `ListExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=list` |
 | `ProgressIndicator` | `progress-indicator` — `progress-indicator.md` | `ProgressIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=progress-indicator` |

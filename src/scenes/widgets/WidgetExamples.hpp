@@ -26,6 +26,8 @@
 #include <memory>
 #include <string>
 
+#include <guillaume/entities/divider.hpp>
+
 #include "scenes/gallery/GalleryPages.hpp"
 
 /**
@@ -308,6 +310,41 @@ namespace app::scenes::widgets
 		public:
 		using Page::Page;
 		void onEnter(void) override;
+	};
+
+	/**
+	 * @brief The Divider example page: the three variants, the hairline and
+	 * bold thicknesses, and a divider changed after creation.
+	 *
+	 * Opened by the Divider page button of the Lists page, or at start-up
+	 * with GETTING_STARTED_WIDGET=divider. Its Back button returns to the
+	 * Lists page.
+	 */
+	class DividerExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the dividers and their controls.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Release the divider changed after creation.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The divider the controls change.
+		std::shared_ptr<guillaume::entities::Divider> _sample;
+		/// Variant of the divider.
+		guillaume::entities::Divider::Variant _variant {
+			guillaume::entities::Divider::Variant::FullWidth
+		};	  ///< Current variant of the divider
+		bool _isBold	  = false;	  ///< Whether the divider is bold
+		bool _isWideInset = false;	  ///< Whether the inset is 32 dp
+		bool _isPrimary	  = false;	  ///< Whether the color is Primary
 	};
 
 	/// Search: a search field with a leading icon, a clear button and the
