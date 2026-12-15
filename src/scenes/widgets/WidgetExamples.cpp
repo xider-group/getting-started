@@ -83,6 +83,9 @@ namespace app::scenes::widgets
 		if (slug == "search") {
 			home.goToScene<SearchExamplePage>();
 		}
+		if (slug == "card") {
+			home.goToScene<CardExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets

@@ -98,6 +98,16 @@ namespace app::scenes::gallery
 			outlined->addAction("Share", logger("Card action: share"));
 			outlined->addAction("Open", logger("Card action: open"));
 			widgets.push_back(outlined);
+
+			entities::Button::Builder pageBuilder(registry, *row);
+			widgets.push_back(pageBuilder.makeIconButton(
+				row, "Card page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::CardExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
 			endRow(row, "Card", widgets);
 		}
 
