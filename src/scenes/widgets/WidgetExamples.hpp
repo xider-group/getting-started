@@ -295,6 +295,25 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The Badge example page: the three variants, the label rule, the
+	 * setters and the SurfaceBase pitfalls.
+	 *
+	 * Opened by the Badge page button of the Lists page, or at start-up with
+	 * GETTING_STARTED_WIDGET=badge. Its Back button returns to the Lists
+	 * page.
+	 */
+	class BadgeExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the badges, their buttons and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

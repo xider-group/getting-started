@@ -32,8 +32,11 @@
 #include <guillaume/theme.hpp>
 
 #include <guillaume/entities/badge.hpp>
+#include <guillaume/entities/button.hpp>
 #include <guillaume/entities/divider.hpp>
 #include <guillaume/entities/list.hpp>
+
+#include "scenes/widgets/WidgetExamples.hpp"
 
 namespace app::scenes::gallery
 {
@@ -66,6 +69,17 @@ namespace app::scenes::gallery
 				badgeBuilder.makeBadge(row, "3", Badge::Variant::Small));
 			widgets.push_back(
 				badgeBuilder.makeBadge(row, "999+", Badge::Variant::Large));
+
+			entities::Button::Builder buttonBuilder(registry, *row);
+			widgets.push_back(buttonBuilder.makeIconButton(
+				row, "Badge page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::BadgeExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false));
+
 			endRow(row, "Divider, Badge", widgets);
 		}
 
