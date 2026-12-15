@@ -22,8 +22,11 @@
 
 #pragma once
 
+#include <cstddef>
 #include <memory>
 #include <string>
+
+#include <guillaume/entities/divider.hpp>
 
 #include "scenes/gallery/GalleryPages.hpp"
 
@@ -47,8 +50,32 @@
  * src/Application.hpp, in the order of docs/getting-started/README.md.
  */
 
+namespace guillaume::entities
+{
+	class Surface;
+}
+
 namespace app::scenes::widgets
 {
+	/**
+	 * @brief The Card example page: the three variants, a card with every
+	 * section, the builder options and the disabled state.
+	 *
+	 * Opened by the Card page button of the Containers page, or at start-up
+	 * with GETTING_STARTED_WIDGET=card. Its Back button returns to the
+	 * Containers page.
+	 */
+	class CardExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the cards and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
 	/**
 	 * @brief The View example page: a column, a row and their layout.
 	 *
@@ -285,6 +312,41 @@ namespace app::scenes::widgets
 		void onEnter(void) override;
 	};
 
+	/**
+	 * @brief The Divider example page: the three variants, the hairline and
+	 * bold thicknesses, and a divider changed after creation.
+	 *
+	 * Opened by the Divider page button of the Lists page, or at start-up
+	 * with GETTING_STARTED_WIDGET=divider. Its Back button returns to the
+	 * Lists page.
+	 */
+	class DividerExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the dividers and their controls.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Release the divider changed after creation.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The divider the controls change.
+		std::shared_ptr<guillaume::entities::Divider> _sample;
+		/// Variant of the divider.
+		guillaume::entities::Divider::Variant _variant {
+			guillaume::entities::Divider::Variant::FullWidth
+		};	  ///< Current variant of the divider
+		bool _isBold	  = false;	  ///< Whether the divider is bold
+		bool _isWideInset = false;	  ///< Whether the inset is 32 dp
+		bool _isPrimary	  = false;	  ///< Whether the color is Primary
+	};
+
 	/// Search: a search field with a leading icon, a clear button and the
 	/// two Paper variants.
 	class SearchExamplePage: public gallery::Page
@@ -329,6 +391,36 @@ namespace app::scenes::widgets
 		public:
 		using Page::Page;
 		void onEnter(void) override;
+	};
+
+	/**
+	 * @brief The Surface example page: the elevation levels, the two modes
+	 * and the setters that restyle a surface at run time.
+	 *
+	 * Opened by the Surface page button of the Containers page, or at
+	 * start-up with GETTING_STARTED_WIDGET=surface. Its Back button returns
+	 * to the Containers page. Each click prints a `[gallery]` line.
+	 */
+	class SurfaceExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the surfaces and their controls.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Release the surface the controls change.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The surface the Elevation and Mode buttons restyle.
+		std::shared_ptr<guillaume::entities::Surface> _interactive;
+		std::size_t _level { 3 };	  ///< Index of the elevation level
+		bool _isElevated { true };	  ///< Whether it casts a shadow
 	};
 
 }	 // namespace app::scenes::widgets

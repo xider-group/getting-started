@@ -72,4 +72,7 @@ and the `[gallery]` line each interaction prints. The page is also the place
 to start when adding a widget to the application: begin with the
 [`View` page](getting-started/view.md), a complete single-widget example, then
 follow the [index](getting-started/README.md) for the other widgets, such as
-[`badge.md`](getting-started/badge.md) for `Badge`.
+the [`Surface` page](getting-started/surface.md), the
+[`Card` page](getting-started/card.md), the
+[`Divider` page](getting-started/divider.md) and the
+[`Badge` page](getting-started/badge.md).

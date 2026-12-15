@@ -60,9 +60,10 @@ namespace app
 		scenes::widgets::RadioGroupExamplePage,
 		scenes::widgets::SwitchExamplePage, scenes::widgets::ChipExamplePage,
 		scenes::widgets::TextExamplePage, scenes::widgets::IconExamplePage,
-		scenes::widgets::ImageExamplePage,
+		scenes::widgets::ImageExamplePage, scenes::widgets::DividerExamplePage,
 		scenes::widgets::TextFieldExamplePage,
-		scenes::widgets::SearchExamplePage, scenes::widgets::ViewExamplePage,
+		scenes::widgets::SearchExamplePage, scenes::widgets::SurfaceExamplePage,
+		scenes::widgets::CardExamplePage, scenes::widgets::ViewExamplePage,
 		scenes::widgets::BadgeExamplePage>;
 
 }	 // namespace app
