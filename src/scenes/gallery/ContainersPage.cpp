@@ -101,6 +101,21 @@ namespace app::scenes::gallery
 			endRow(row, "Card", widgets);
 		}
 
+		// Surface is a panel whose fill follows its elevation; its example
+		// page shows the levels, the modes and the setters.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto surfacePage = builder.makeButton(
+				row, "Surface page",
+				[this]() {
+					goToScene<widgets::SurfaceExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Surface", { surfacePage });
+		}
+
 		// View is the container the page itself is built from; its example
 		// page shows the layout options.
 		{
