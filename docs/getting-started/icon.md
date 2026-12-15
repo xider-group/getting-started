@@ -83,8 +83,8 @@ void IconExamplePage::onEnter(void)
 		endRow(row, "Builder options", { settings });
 	}
 
-	// One icon, changed by the buttons. A style changes what is stored,
-	// but the font that is loaded stays Material Symbols Outlined.
+	// One icon, changed by the buttons. The style selects the Material
+	// Symbols family the glyph is measured and drawn with.
 	{
 		auto row = beginRow();
 		entities::Icon::Builder builder(registry, *row);
@@ -186,12 +186,11 @@ icons.
   it.
 - **The `Bound` is overwritten every frame with the measured size.** Size an
   icon with its font size; there is no separate size to set.
-- **Both systems load Material Symbols Outlined whatever `style` says.** The
-  style is stored in
-  [`components::Glyph`](https://github.com/etib-corp/guillaume/blob/19acdbf973e157be350bd5d71c0e2845b3a98c77/headers/guillaume/components/glyph.hpp)
-  and is part of the measure cache key, but the drawn glyph is the Outlined
-  one. Treat the style buttons above as a demonstration of the field, not of a
-  different drawing.
+- **The style selects the Material Symbols family.** Since `v2026.9.0`
+  `Outlined`, `Rounded` and `Sharp` load
+  `fonts/Material_Symbols_<Style>/` from the resource root, so an
+  application must ship the directory of every style it draws; this one
+  copies the three from guillaume's example assets.
 
 ### Accessibility
 
@@ -222,8 +221,8 @@ has the label "Icon changed by the buttons".
     `settings` and `delete`, and prints `[gallery] Glyph: <name>`.
   - **Smaller** and **Larger** change the font size in steps of 8 dp between
     16 and 72, and print `[gallery] Font size: <dp>`.
-  - **Outlined**, **Rounded** and **Sharp** store a new style and print
-    `[gallery] Style: <style>`; the drawing stays Outlined.
+  - **Outlined**, **Rounded** and **Sharp** redraw the icon in that family
+    and print `[gallery] Style: <style>`.
   - **Text page** returns to the family page, and **Home** to the start-up
     scene.
 

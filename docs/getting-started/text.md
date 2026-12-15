@@ -61,11 +61,14 @@ and `Small`, plus `Default`. `Count` is not a role. The token of a role is a
 `TypeToken` (font family, weight, size, line height and letter spacing), so
 the theme can change what a role looks like without changing the scene.
 
-There is no font-type or font-family option on `Text`. An older revision had
-a `Text::Type` enum (`Normal`, `Condensed`, `Monospace`, `Serif`, `Slab`)
-that no system read; it was removed from the pinned revision. The systems
-also choose the font file from the weight of the role (`theme::fontPath`), so
-the font family in a `TypeToken` is not read either.
+There is no font-type enum on `Text`. An older revision had a `Text::Type`
+enum (`Normal`, `Condensed`, `Monospace`, `Serif`, `Slab`) that no system
+read; it was removed. Since `v2026.9.0` the systems do read the font family
+and weight of the role: `theme::fontPath(family, weight)` resolves
+`fonts/<Family>/<Family>-<Weight>.ttf`, the library ships the upright Roboto
+family (Thin 100 to Black 900, no italic), and an unknown family falls back
+to Roboto with one warning per name. A different family needs its directory
+under the resource root and its entry in the library's bundled families.
 
 ## Colour
 

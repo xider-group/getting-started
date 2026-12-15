@@ -40,6 +40,12 @@ add_custom_command(TARGET ${APP_NAME} POST_BUILD
     COMMAND ${CMAKE_COMMAND} -E copy_if_different
         ${APP_SYMBOLS_FONT_FILES}
         ${APP_RUNTIME_DIR}/${APP_SYMBOLS_FONT_DIR}
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+        ${APP_ENGINE_ASSETS_DIR}/${APP_SYMBOLS_ROUNDED_DIR}
+        ${APP_RUNTIME_DIR}/${APP_SYMBOLS_ROUNDED_DIR}
+    COMMAND ${CMAKE_COMMAND} -E copy_directory
+        ${APP_ENGINE_ASSETS_DIR}/${APP_SYMBOLS_SHARP_DIR}
+        ${APP_RUNTIME_DIR}/${APP_SYMBOLS_SHARP_DIR}
     COMMENT "Copying engine shaders and fonts"
     VERBATIM
 )
