@@ -18,7 +18,7 @@ include(FetchContent)
 # first so that this revision is the one they both get.
 set(APP_UTILITY_REVISION   v2026.3.2)
 set(APP_EVAN_REVISION      v2026.4.22)
-set(APP_GUILLAUME_REVISION v2026.7.1)
+set(APP_GUILLAUME_REVISION v2026.9.0)
 # mais has no release tag yet. The application needs ScriptArgument::native()
 # and Python 3.15 (the Android build embeds it), which are on main.
 set(APP_MAIS_REVISION      1bd46860b6066784c63fade921974aa59cbe8cdb)

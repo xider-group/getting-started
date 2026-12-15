@@ -111,8 +111,8 @@ namespace app::scenes::widgets
 			endRow(row, "Builder options", { settings });
 		}
 
-		// One icon, changed by the buttons. A style changes what is stored,
-		// but the font that is loaded stays Material Symbols Outlined.
+		// One icon, changed by the buttons. The style selects the Material
+		// Symbols family the glyph is measured and drawn with.
 		{
 			auto row = beginRow();
 			entities::Icon::Builder builder(registry, *row);
