@@ -95,6 +95,9 @@ namespace app::scenes::widgets
 		if (slug == "card") {
 			home.goToScene<CardExamplePage>();
 		}
+		if (slug == "loading-indicator") {
+			home.goToScene<LoadingIndicatorExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
