@@ -69,7 +69,7 @@ the widgets appear on that page.
 | `View` | `view` — [`view.md`](view.md) | `ViewExamplePage` | `ContainersPage` (4) | `GETTING_STARTED_WIDGET=view` |
 | `Divider` | `divider` — [`divider.md`](divider.md) | `DividerExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=divider` |
 | `Badge` | `badge` — [`badge.md`](badge.md) | `BadgeExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=badge` |
-| `List` | `list` — `list.md` | `ListExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=list` |
+| `List` | `list` — [`list.md`](list.md) | `ListExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=list` |
 | `ProgressIndicator` | `progress-indicator` — `progress-indicator.md` | `ProgressIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=progress-indicator` |
 | `LoadingIndicator` | `loading-indicator` — `loading-indicator.md` | `LoadingIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=loading-indicator` |
 | `Snackbar` | `snackbar` — `snackbar.md` | `SnackbarExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=snackbar` |

@@ -76,3 +76,4 @@ the [`Surface` page](getting-started/surface.md), the
 [`Card` page](getting-started/card.md), the
 [`Divider` page](getting-started/divider.md) and the
 [`Badge` page](getting-started/badge.md).
+[`list.md`](getting-started/list.md) for `List`.
