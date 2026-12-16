@@ -128,7 +128,18 @@ namespace app::scenes::gallery
 			auto list = builder.makeList(row, List::Variant::TwoLine,
 										 { List::subheader("Mail"), inbox, sent,
 										   List::divider(), folders });
-			endRow(row, "List", { list });
+
+			entities::Button::Builder buttonBuilder(registry, *row);
+			auto listPage = buttonBuilder.makeIconButton(
+				row, "List page", "arrow_forward",
+				guillaume::components::Glyph::Style::Outlined,
+				[this]() {
+					goToScene<widgets::ListExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+
+			endRow(row, "List", { list, listPage });
 		}
 
 		endPage<ContainersPage, FeedbackPage>();

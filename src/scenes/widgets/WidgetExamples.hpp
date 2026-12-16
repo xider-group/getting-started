@@ -27,6 +27,7 @@
 #include <string>
 
 #include <guillaume/entities/divider.hpp>
+#include <guillaume/entities/list.hpp>
 
 #include "scenes/gallery/GalleryPages.hpp"
 
@@ -373,6 +374,38 @@ namespace app::scenes::widgets
 		 * @brief Build the badges, their buttons and the navigation row.
 		 */
 		void onEnter(void) override;
+	};
+
+	/**
+	 * @brief The List example page: the three variants, a subheader, a
+	 * divider, an accordion and the setters.
+	 *
+	 * Opened by the List page button of the Lists page, or at start-up with
+	 * GETTING_STARTED_WIDGET=list. Its Back button returns to the Lists
+	 * page.
+	 */
+	class ListExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the lists and their controls.
+		 */
+		void onEnter(void) override;
+
+		/**
+		 * @brief Release the list the controls change.
+		 */
+		void onExit(void) override;
+
+		private:
+		/// The TwoLine list the controls change.
+		std::shared_ptr<guillaume::entities::List> _list;
+		/// Whether the first row of that list is disabled.
+		bool _disabled { false };
+		/// Whether the replaced items are shown.
+		bool _itemsReplaced { false };
 	};
 
 	/**
