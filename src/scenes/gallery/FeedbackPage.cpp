@@ -29,6 +29,8 @@
 
 #include "scenes/gallery/GalleryPages.hpp"
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 #include <guillaume/theme.hpp>
 
 #include <guillaume/entities/button.hpp>
@@ -73,6 +75,21 @@ namespace app::scenes::gallery
 			widgets.push_back(loadingBuilder.makeLoadingIndicator(
 				row, Loading::Variant::Linear));
 			endRow(row, "Progress, Loading", widgets);
+		}
+
+		// The LoadingIndicator example page: the two variants, the builder
+		// options, the start and stop lifecycle and the setters.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto loadingPage = builder.makeButton(
+				row, "LoadingIndicator page",
+				[this]() {
+					goToScene<widgets::LoadingIndicatorExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "LoadingIndicator", { loadingPage });
 		}
 
 		// Overlays, each opened by a button. The snackbar sits in the row;

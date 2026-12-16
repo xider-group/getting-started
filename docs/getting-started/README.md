@@ -71,7 +71,7 @@ the widgets appear on that page.
 | `Badge` | `badge` — [`badge.md`](badge.md) | `BadgeExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=badge` |
 | `List` | `list` — `list.md` | `ListExamplePage` | `ListsPage` (5) | `GETTING_STARTED_WIDGET=list` |
 | `ProgressIndicator` | `progress-indicator` — `progress-indicator.md` | `ProgressIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=progress-indicator` |
-| `LoadingIndicator` | `loading-indicator` — `loading-indicator.md` | `LoadingIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=loading-indicator` |
+| `LoadingIndicator` | `loading-indicator` — [`loading-indicator.md`](loading-indicator.md) | `LoadingIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=loading-indicator` |
 | `Snackbar` | `snackbar` — `snackbar.md` | `SnackbarExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=snackbar` |
 | `Dialog` | `dialog` — `dialog.md` | `DialogExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=dialog` |
 | `Menu` | `menu` — `menu.md` | `MenuExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=menu` |
