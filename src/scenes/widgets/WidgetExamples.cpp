@@ -95,6 +95,9 @@ namespace app::scenes::widgets
 		if (slug == "card") {
 			home.goToScene<CardExamplePage>();
 		}
+		if (slug == "dialog") {
+			home.goToScene<DialogExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
