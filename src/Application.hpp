@@ -64,6 +64,7 @@ namespace app
 		scenes::widgets::TextFieldExamplePage,
 		scenes::widgets::SearchExamplePage, scenes::widgets::SurfaceExamplePage,
 		scenes::widgets::CardExamplePage, scenes::widgets::ViewExamplePage,
-		scenes::widgets::BadgeExamplePage>;
+		scenes::widgets::BadgeExamplePage,
+		scenes::widgets::SnackbarExamplePage>;
 
 }	 // namespace app

@@ -376,6 +376,25 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The Snackbar example page: the three variants, each shown from
+	 * a button, the duration constants and the lifecycle calls.
+	 *
+	 * Opened by the Snackbar page button of the Feedback page, or at
+	 * start-up with GETTING_STARTED_WIDGET=snackbar. Its Back button returns
+	 * to the Feedback page. Every interaction prints a `[gallery]` line.
+	 */
+	class SnackbarExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the snackbars, their buttons and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing
