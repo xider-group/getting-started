@@ -39,6 +39,8 @@
 #include <guillaume/entities/snackbar.hpp>
 #include <guillaume/entities/tooltip.hpp>
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 namespace app::scenes::gallery
 {
 	namespace entities = guillaume::entities;
@@ -95,6 +97,13 @@ namespace app::scenes::gallery
 				row, "Snackbar",
 				[snackbarPointer]() {
 					snackbarPointer->show();
+				},
+				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+				false));
+			widgets.push_back(buttonBuilder.makeButton(
+				row, "Snackbar page",
+				[this]() {
+					goToScene<widgets::SnackbarExamplePage>();
 				},
 				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
 				false));
