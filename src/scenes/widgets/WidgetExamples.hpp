@@ -423,4 +423,24 @@ namespace app::scenes::widgets
 		bool _isElevated { true };	  ///< Whether it casts a shadow
 	};
 
+	/**
+	 * @brief The Dialog example page: the four variants, the builder options
+	 * and the actions.
+	 *
+	 * Opened by the Dialog page button of the Feedback page, or at start-up
+	 * with GETTING_STARTED_WIDGET=dialog. Its Back button returns to the
+	 * Feedback page. Each interaction prints a `[gallery]` line.
+	 */
+	class DialogExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the dialogs, their open buttons and the navigation
+		 * row.
+		 */
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets
