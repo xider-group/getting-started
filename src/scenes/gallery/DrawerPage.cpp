@@ -29,11 +29,14 @@
 
 #include "scenes/gallery/GalleryPages.hpp"
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 #include <cstddef>
 #include <string>
 
 #include <guillaume/theme.hpp>
 
+#include <guillaume/entities/button.hpp>
 #include <guillaume/entities/navigation_drawer.hpp>
 
 namespace app::scenes::gallery
@@ -69,6 +72,21 @@ namespace app::scenes::gallery
 				{ { "inbox", "Inbox" }, { "send", "Sent" } }));
 
 			endRow(row, "NavigationDrawer", widgets);
+		}
+
+		// The NavigationDrawer example page: the three variants, sections,
+		// a divider and the index-change handler.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto drawerPage = builder.makeButton(
+				row, "NavigationDrawer page",
+				[this]() {
+					goToScene<widgets::NavigationDrawerExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Drawer", { drawerPage });
 		}
 
 		endPage<NavigationPage, MeshPage>();

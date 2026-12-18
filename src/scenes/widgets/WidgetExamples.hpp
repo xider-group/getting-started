@@ -376,6 +376,27 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The NavigationDrawer example page: the standard, modal and
+	 * collapsed variants, sections, a divider, trailing text and the
+	 * index-change handler.
+	 *
+	 * Opened by the NavigationDrawer button of the Drawer page, or at
+	 * start-up with GETTING_STARTED_WIDGET=navigation-drawer. Its Back
+	 * button returns to the Drawer page.
+	 */
+	class NavigationDrawerExamplePage: public gallery::Page
+	{
+		public:
+		using gallery::Page::Page;
+
+		/**
+		 * @brief Build the drawers, the modal trigger and the navigation
+		 * row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing
