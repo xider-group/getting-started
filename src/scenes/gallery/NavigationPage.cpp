@@ -35,7 +35,10 @@
 #include <guillaume/theme.hpp>
 
 #include <guillaume/entities/app_bar.hpp>
+#include <guillaume/entities/button.hpp>
 #include <guillaume/entities/navigation_bar.hpp>
+
+#include "scenes/widgets/WidgetExamples.hpp"
 
 namespace app::scenes::gallery
 {
@@ -64,6 +67,21 @@ namespace app::scenes::gallery
 					.withFixedWidth(480.0f)
 					.makeAppBar(row, AppBar::Variant::Small);
 			endRow(row, "AppBar", { appBar });
+		}
+
+		// The AppBar example page: the five variants and the elevated
+		// option.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto appBarPage = builder.makeButton(
+				row, "AppBar page",
+				[this]() {
+					goToScene<widgets::AppBarExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "AppBar", { appBarPage });
 		}
 
 		// Navigation bar.

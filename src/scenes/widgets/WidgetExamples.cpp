@@ -38,6 +38,9 @@ namespace app::scenes::widgets
 		if (slug == "view") {
 			home.goToScene<ViewExamplePage>();
 		}
+		if (slug == "app-bar") {
+			home.goToScene<AppBarExamplePage>();
+		}
 		if (slug == "badge") {
 			home.goToScene<BadgeExamplePage>();
 		}

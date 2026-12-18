@@ -376,6 +376,25 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The AppBar example page: the five variants, each with a title,
+	 * a navigation icon and two actions, plus the elevated option.
+	 *
+	 * Opened by the AppBar page button of the Navigation page, or at start-up
+	 * with GETTING_STARTED_WIDGET=app-bar. Its Back button returns to the
+	 * Navigation page. Each icon click prints a `[gallery]` line.
+	 */
+	class AppBarExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the app bars and the navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing
