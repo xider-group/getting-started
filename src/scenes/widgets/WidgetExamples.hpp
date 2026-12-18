@@ -376,6 +376,27 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The NavigationBar example page: the two variants, a badge, the
+	 * callbacks and the setters.
+	 *
+	 * Opened by the NavigationBar page button of the Navigation page, or at
+	 * start-up with GETTING_STARTED_WIDGET=navigation-bar. Its Back button
+	 * returns to the Navigation page. Each destination press and each
+	 * control prints a `[gallery]` line.
+	 */
+	class NavigationBarExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the navigation bars, their controls and the
+		 * navigation row.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

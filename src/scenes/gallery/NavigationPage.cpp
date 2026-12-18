@@ -37,6 +37,8 @@
 #include <guillaume/entities/app_bar.hpp>
 #include <guillaume/entities/navigation_bar.hpp>
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 namespace app::scenes::gallery
 {
 	namespace entities = guillaume::entities;
@@ -80,6 +82,21 @@ namespace app::scenes::gallery
 			});
 			bar->setBadge(1, "3");
 			endRow(row, "NavigationBar", { bar });
+		}
+
+		// The NavigationBar example page: the two variants, a badge and the
+		// callbacks.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(registry, *row);
+			auto navigationBarPage = builder.makeButton(
+				row, "NavigationBar page",
+				[this]() {
+					goToScene<widgets::NavigationBarExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "NavigationBar", { navigationBarPage });
 		}
 
 		endPage<FeedbackPage, DrawerPage>();

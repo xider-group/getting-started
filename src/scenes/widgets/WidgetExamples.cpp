@@ -95,6 +95,9 @@ namespace app::scenes::widgets
 		if (slug == "card") {
 			home.goToScene<CardExamplePage>();
 		}
+		if (slug == "navigation-bar") {
+			home.goToScene<NavigationBarExamplePage>();
+		}
 	}
 
 }	 // namespace app::scenes::widgets
