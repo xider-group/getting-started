@@ -49,6 +49,7 @@ add_library(${APP_NAME}_core STATIC
     scenes/widgets/CardExamplePage.cpp
     scenes/widgets/ViewExamplePage.cpp
     scenes/widgets/BadgeExamplePage.cpp
+    scenes/widgets/AppBarExamplePage.cpp
 )
 
 target_include_directories(${APP_NAME}_core
