@@ -423,4 +423,23 @@ namespace app::scenes::widgets
 		bool _isElevated { true };	  ///< Whether it casts a shadow
 	};
 
+	/**
+	 * @brief The Menu example page: a dropdown and a context menu anchored to
+	 * a button, and a menu changed after creation.
+	 *
+	 * Opened by the Menu page button of the Feedback page, or at start-up with
+	 * GETTING_STARTED_WIDGET=menu. Its Back button returns to the Feedback
+	 * page. Each click prints a `[gallery]` line.
+	 */
+	class MenuExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the menus, their triggers and their controls.
+		 */
+		void onEnter(void) override;
+	};
+
 }	 // namespace app::scenes::widgets

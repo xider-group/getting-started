@@ -74,7 +74,7 @@ the widgets appear on that page.
 | `LoadingIndicator` | `loading-indicator` — `loading-indicator.md` | `LoadingIndicatorExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=loading-indicator` |
 | `Snackbar` | `snackbar` — `snackbar.md` | `SnackbarExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=snackbar` |
 | `Dialog` | `dialog` — `dialog.md` | `DialogExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=dialog` |
-| `Menu` | `menu` — `menu.md` | `MenuExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=menu` |
+| `Menu` | `menu` — [`menu.md`](menu.md) | `MenuExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=menu` |
 | `Tooltip` | `tooltip` — `tooltip.md` | `TooltipExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=tooltip` |
 | `AppBar` | `app-bar` — `app-bar.md` | `AppBarExamplePage` | `NavigationPage` (7) | `GETTING_STARTED_WIDGET=app-bar` |
 | `NavigationBar` | `navigation-bar` — `navigation-bar.md` | `NavigationBarExamplePage` | `NavigationPage` (7) | `GETTING_STARTED_WIDGET=navigation-bar` |
