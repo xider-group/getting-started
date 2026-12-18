@@ -78,7 +78,7 @@ the widgets appear on that page.
 | `Tooltip` | `tooltip` — `tooltip.md` | `TooltipExamplePage` | `FeedbackPage` (6) | `GETTING_STARTED_WIDGET=tooltip` |
 | `AppBar` | `app-bar` — `app-bar.md` | `AppBarExamplePage` | `NavigationPage` (7) | `GETTING_STARTED_WIDGET=app-bar` |
 | `NavigationBar` | `navigation-bar` — `navigation-bar.md` | `NavigationBarExamplePage` | `NavigationPage` (7) | `GETTING_STARTED_WIDGET=navigation-bar` |
-| `NavigationDrawer` | `navigation-drawer` — `navigation-drawer.md` | `NavigationDrawerExamplePage` | `DrawerPage` (8) | `GETTING_STARTED_WIDGET=navigation-drawer` |
+| `NavigationDrawer` | `navigation-drawer` — [`navigation-drawer.md`](navigation-drawer.md) | `NavigationDrawerExamplePage` | `DrawerPage` (8) | `GETTING_STARTED_WIDGET=navigation-drawer` |
 | `Mesh` | `mesh` — `mesh.md` | `MeshExamplePage` | `MeshPage` (9) | `GETTING_STARTED_WIDGET=mesh` |
 
 Each scene lives in `src/scenes/widgets/<Widget>ExamplePage.cpp` and is
