@@ -29,6 +29,8 @@
 
 #include "scenes/gallery/GalleryPages.hpp"
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 #include <guillaume/theme.hpp>
 
 #include <guillaume/entities/button.hpp>
@@ -147,6 +149,14 @@ namespace app::scenes::gallery
 				row, entities::Tooltip::Variant::Plain, "A plain tooltip");
 			tooltip->setAnchor(tooltipAnchor);
 			widgets.push_back(tooltipAnchor);
+
+			widgets.push_back(buttonBuilder.makeButton(
+				row, "Tooltip page",
+				[this]() {
+					goToScene<widgets::TooltipExamplePage>();
+				},
+				Button::Color::Tonal, Button::Shape::Round, Button::Size::Small,
+				false));
 
 			widgets.push_back(snackbar);
 			endRow(row, "Overlays", widgets);

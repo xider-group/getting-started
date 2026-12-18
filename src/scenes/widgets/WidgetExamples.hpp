@@ -376,6 +376,25 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The Tooltip example page: the Plain and Rich variants, the
+	 * anchor, the hover delays and the fixed width.
+	 *
+	 * Opened by the Tooltip page button of the Feedback page, or at start-up
+	 * with GETTING_STARTED_WIDGET=tooltip. Its Back button returns to the
+	 * Feedback page. Each click prints a `[gallery]` line.
+	 */
+	class TooltipExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the tooltips, their anchors and their controls.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing
