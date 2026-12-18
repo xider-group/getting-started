@@ -376,6 +376,25 @@ namespace app::scenes::widgets
 	};
 
 	/**
+	 * @brief The Mesh example page: the model with and without a texture,
+	 * the fit size, the builder options and the setters.
+	 *
+	 * Opened by the Mesh page button of the Mesh page, or at start-up with
+	 * GETTING_STARTED_WIDGET=mesh. Its Back button returns to the Mesh page.
+	 * Each click prints a `[gallery]` line.
+	 */
+	class MeshExamplePage: public gallery::Page
+	{
+		public:
+		using Page::Page;
+
+		/**
+		 * @brief Build the models and their controls.
+		 */
+		void onEnter(void) override;
+	};
+
+	/**
 	 * @brief Open the example page for a widget slug.
 	 *
 	 * An unknown slug does nothing, so a page can be added without changing

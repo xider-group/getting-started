@@ -33,6 +33,8 @@
 
 #include <guillaume/entities/mesh.hpp>
 
+#include "scenes/widgets/WidgetExamples.hpp"
+
 namespace app::scenes::gallery
 {
 	namespace entities = guillaume::entities;
@@ -51,6 +53,21 @@ namespace app::scenes::gallery
 		auto teapot = meshBuilder.makeMesh(row, "models/teapot.obj", "");
 		teapot->setFitSize(160.0f);
 		endRow(row, "Mesh", { teapot });
+
+		// Mesh is the only widget of this page; its example page shows the
+		// texture, the fit size and the setters.
+		{
+			auto row = beginRow();
+			entities::Button::Builder builder(getComponentRegistry(), *row);
+			auto meshPage = builder.makeButton(
+				row, "Mesh page",
+				[this]() {
+					goToScene<widgets::MeshExamplePage>();
+				},
+				entities::Button::Color::Tonal, entities::Button::Shape::Round,
+				entities::Button::Size::Small, false);
+			endRow(row, "Example page", { meshPage });
+		}
 
 		endPage<DrawerPage, ThemePage>();
 	}

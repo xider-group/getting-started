@@ -74,5 +74,6 @@ to start when adding a widget to the application: begin with the
 follow the [index](getting-started/README.md) for the other widgets, such as
 the [`Surface` page](getting-started/surface.md), the
 [`Card` page](getting-started/card.md), the
-[`Divider` page](getting-started/divider.md) and the
-[`Badge` page](getting-started/badge.md).
+[`Divider` page](getting-started/divider.md),
+the [`Badge` page](getting-started/badge.md) and the
+[`Mesh` page](getting-started/mesh.md).
